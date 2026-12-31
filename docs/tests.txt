@@ -1,0 +1,37 @@
+test_bad_urls (test_details.DetailTests.test_bad_urls) ... ok
+test_challenge (test_details.DetailTests.test_challenge) ... ok
+test_delivered_html (test_details.DetailTests.test_delivered_html) ... ok
+test_direct_url (test_details.DetailTests.test_direct_url) ... ok
+test_excerpt (test_details.DetailTests.test_excerpt) ... ok
+test_export (test_details.DetailTests.test_export) ... ok
+test_heading (test_details.DetailTests.test_heading) ... ok
+test_local (test_details.DetailTests.test_local) ... ok
+test_stop_restricted (test_details.DetailTests.test_stop_restricted) ... ok
+test_wrong_identity (test_details.DetailTests.test_wrong_identity) ... ok
+test_api_failure (test_scraper.Tests.test_api_failure) ... ok
+test_cursor (test_scraper.Tests.test_cursor) ... ok
+test_links (test_scraper.Tests.test_links) ... ok
+test_pagination (test_scraper.Tests.test_pagination) ... ok
+test_repeat_stop (test_scraper.Tests.test_repeat_stop) ... ok
+test_scope (test_scraper.Tests.test_scope) ... ok
+test_validation (test_scraper.Tests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.103s
+
+OK
+Detail 1 / 1
+Saving islamabad_rentals_partial.csv
+Saving islamabad_rentals_partial.xlsx
+Detail 1 / 1
+Detail 1 / 2
+Detail requests stopped. HTTP 403
+API total None
+Page 1 | received 25 / None
+API total None
+Page 1 | received 25 / None
+API total None
+Page 1 | received 25 / None
+Rejected record: KeyError 'externalID'
+Rejected record: ValueError invalid identity, price or scope
+Valid unique rows 1 | duplicates 1 | rejected 2

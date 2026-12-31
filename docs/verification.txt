@@ -1,0 +1,4 @@
+12,247 unique records, newest first. CSV and XLSX match.
+All Excel hyperlink targets match the URL and property ID.
+Missing agencies: 591
+Flagged areas: 6

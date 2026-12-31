@@ -1,0 +1,19 @@
+digraph workflow {
+graph [bgcolor="#F4F8FA",pad=.35,ranksep=.32]
+node [shape=box style="rounded,filled" fillcolor="#11435B" fontcolor=white fontname="DejaVu Sans" margin=".22,.14"]
+edge [color="#167F79" fontname="DejaVu Sans" fontsize=10]
+a[label="CLI   /   page count or all"]
+b[label="Requests   /   NDJSON multi-search\nIslamabad · Homes · For rent"]
+c[label="25 results per page\nCheck response and sort keys"]
+d[label="Validate scope and fields\nDeduplicate by external ID"]
+h[label="API link + ID check\nOptional property details"]
+e[label="Pandas   /   compare counts"]
+f[label="CSV   +   Excel" fillcolor="#08746C"]
+g[label="Partial files + warning" fillcolor="#9A4C29"]
+a->b->c
+c->b[label=" next batch"]
+c->d[label=" end or interruption"]
+d->h->e
+e->f[label=" matched"]
+e->g[label=" incomplete"]
+}
