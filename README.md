@@ -4,6 +4,12 @@ A Python-based real estate data extraction pipeline designed to collect, clean, 
 
 The project demonstrates REST API integration, NDJSON requests, automated pagination, data cleaning, duplicate removal and structured CSV and Excel exports.
 
+[![Offline tests](https://github.com/talha-the-dev1169/zameen-real-estate-scraper/actions/workflows/tests.yml/badge.svg)](https://github.com/talha-the-dev1169/zameen-real-estate-scraper/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-3776AB?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458?logo=pandas)
+![Export](https://img.shields.io/badge/Export-CSV%20%7C%20Excel-217346)
+![Records](https://img.shields.io/badge/Verified%20Run-12%2C247%20Records-success)
+
 ## Key Features
 
 - Automated API-based property extraction
