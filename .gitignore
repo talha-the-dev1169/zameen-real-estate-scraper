@@ -1,0 +1,51 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+
+# Extracted production datasets
+output/
+data/
+*.csv
+*.xlsx
+*.xls
+*.jsonl
+*.ndjson
+
+# Allow public portfolio samples
+!samples/sample_rentals.csv
+!samples/sample_rentals.xlsx
+
+# Temporary Excel files
+~$*
+
+# Saved property pages
+saved-pages/
+*.html
+
+# Runtime logs
+logs/
+*.log
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
