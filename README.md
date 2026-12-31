@@ -270,3 +270,16 @@ Users should respect website terms, applicable permissions, rate limits and acce
 ## Disclaimer
 
 This is an independent project and is not affiliated with or endorsed by Zameen.com.
+
+---
+
+## Author
+
+**Muhammad Talha**
+
+Python Developer | Web Scraping & Data Extraction Specialist
+
+Specialising in web scraping, API integration, browser automation,
+data cleaning and structured data extraction solutions.
+
+- **GitHub:** [@talha-the-dev1169](https://github.com/talha-the-dev1169)
